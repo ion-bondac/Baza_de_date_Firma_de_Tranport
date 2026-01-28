@@ -1,0 +1,59 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev11g class="oracle.dbtools.crest.model.design.storage.oracle.v11g.TableProxyOraclev11g" name="Clienti" directorySegmentName="seg_0" id="E0267E9E-7607-49B6-0DAB-DFD829548F81">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="Data_inregistrarii" id="426681C6-01BA-7A40-6DB8-50249DA548FF">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Prenume_Client" id="53AB1236-EB55-EE77-689D-82794F81CFAE">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Categorie" id="5AF719BF-4954-2976-5EA8-CC2543FC5121">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Id_client" id="D334CE65-E932-5076-5AA8-FA8CA159BE28">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Adresa_Electronica" id="D5A19766-871C-5CE5-9C2B-9F95DD3243C0">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Nume_Client" id="F0A0F003-2182-E149-B292-15906B0DE5DD">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="Clienti_PK" id="0F916CCE-62B9-6987-D25D-155649067DDA">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+<uniqueKeys>
+<UniqueKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UniqueOraclev10g" name="Clienti_Adresa_Electronica_uk" id="8C102952-5E28-0841-153E-D1D3EE37C731">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</UniqueKey>
+</uniqueKeys>
+</TableProxyOraclev11g>

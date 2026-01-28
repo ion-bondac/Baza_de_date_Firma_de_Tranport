@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="trg_Plati_BRIU" directorySegmentName="seg_0" id="915B3386-15DA-C075-3E86-378106EDBD86">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 19:02:56 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<actions>INSERT, UPDATE</actions>
+<body><![CDATA[BEGIN
+ IF( :new.Data_Plata >= SYSDATE )
+ THEN
+ 	RAISE_APPLICATION_ERROR( -20001,
+ 		'Data Invalida: ' || TO_CHAR( :new.Data_Plata, 'DD.MM.YYYY HH24:MI:SS' ) || 'trebuie sa fie mai mica decat data curenta');
+ END IF;
+END; ]]></body>
+<triggerTime>BEFORE</triggerTime>
+<table>77BF798C-A761-70EE-C33E-A31F68036CB2</table>
+</TriggerOraclev10g>

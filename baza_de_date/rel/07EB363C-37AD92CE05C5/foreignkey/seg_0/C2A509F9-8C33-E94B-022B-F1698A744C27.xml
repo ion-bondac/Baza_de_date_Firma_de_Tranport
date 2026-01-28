@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="C2A509F9-8C33-E94B-022B-F1698A744C27" containerWithKeyObject="BEAB6A31-F3D2-B603-AE21-7B3EF606F771" localFKIndex="21A15865-2C6A-B880-5C01-5B54A21FEF83" name="cursa_locatie_plecare_fk">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>006BD90E-DA6D-EA85-4E63-8A9C28D3B304</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<referredTableLongName>Locatii</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>F5449931-A5CD-19D6-FDA0-595034812639</referredTableID>
+<keyObject>D9E4D30F-FC4B-CB73-04BB-50DA9A6F929B</keyObject>
+<referredKeyID>D9E4D30F-FC4B-CB73-04BB-50DA9A6F929B</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>Id_Locatie</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

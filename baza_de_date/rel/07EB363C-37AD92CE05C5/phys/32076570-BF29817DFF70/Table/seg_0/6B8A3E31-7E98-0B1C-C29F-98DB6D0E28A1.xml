@@ -1,0 +1,66 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev11g class="oracle.dbtools.crest.model.design.storage.oracle.v11g.TableProxyOraclev11g" name="Specificatii_Transport" directorySegmentName="seg_0" id="6B8A3E31-7E98-0B1C-C29F-98DB6D0E28A1">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="Nr_Inmatriculare" id="50B187F6-A91D-86F8-A818-6020C2700CBD">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Nr_Locuri" id="893EEC1A-C0B9-79BC-A8C6-2469AD25BB12">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Stare" id="9493B541-5E09-C09C-6DB7-AD33661D72AB">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Id_Transport" id="9BF7BE84-55FD-5D6F-B41C-10323D181095">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Descriere" id="D323AFE1-96D3-FC3B-3C68-6143CCB5DA1A">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="An_Fabricare" id="E8769EB7-9B88-D4A0-0528-94B4E20818D9">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="specificatii_transport_fk" id="F52DAADD-F17E-DE8A-4F5A-D9271EE5E88E">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="Specificatii_Transport_PK" id="C6E76FCC-EEEC-D283-1FEE-8ABBE1452361">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+<uniqueKeys>
+<UniqueKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UniqueOraclev10g" name="Specificatii_Transport_Nr_Inmatriculare_uk" id="1C98FCA4-97E8-625E-209B-574DF84AF36C">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</UniqueKey>
+</uniqueKeys>
+</TableProxyOraclev11g>

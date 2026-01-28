@@ -1,0 +1,87 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="BDA540C2-D90B-E393-22E8-2ADD9729E600" name="Soferi">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>DC1B6449-5351-FDB4-F948-21434F638FD8</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Id_Sofer" id="67B6306B-E2B8-B245-227F-BB25DD6DAC4D">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>2490F391-E7C5-C41E-2180-FE6FAB6680A4</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Nume" id="670771C9-E5D6-0A31-F054-0E70AFF987E4">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>3FDCAFB5-CE26-B46A-5100-05112EE4AFC8</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<constraintName>Soferi_Nume_ck</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="length(Nume) &gt; 0"/>
+</checkConstraint>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Prenume" id="9CB4CC29-ED16-EC13-1053-637533D012F2">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>F2B98EDC-BF5A-ED31-FF1E-BBADC8C2AA5D</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<constraintName>Soferi_Prenume_ck</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="length(Prenume) &gt; 0"/>
+</checkConstraint>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Experienta" id="3A674FE6-1B1E-7092-2648-A0D4180D2713">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>FAF92A8F-693A-1F08-0516-DD242F0B1A47</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<constraintName>Soferi_Experienta_ck</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="Experienta &gt;= 0"/>
+</checkConstraint>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="6E97CEE6-9312-8CA5-AE40-17AA0FA0304B" name="Soferi_PK">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>EC0EB736-8C95-3236-9099-3173F2624EAD</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="67B6306B-E2B8-B245-227F-BB25DD6DAC4D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

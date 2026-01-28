@@ -1,0 +1,137 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="6B8A3E31-7E98-0B1C-C29F-98DB6D0E28A1" name="Specificatii_Transport">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>35892521-587E-5098-725A-AC4BA2856B7E</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Id_Transport" id="9BF7BE84-55FD-5D6F-B41C-10323D181095">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>E03864BF-67B7-98CD-CB23-DB288505467D</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="F78E8B80-1E04-62EF-59FC-F24538ADCEF8" referredColumn="24A9BF6A-DC31-E647-EFCE-B2286B2C9035"/>
+</associations>
+</Column>
+<Column name="Nr_Inmatriculare" id="50B187F6-A91D-86F8-A818-6020C2700CBD">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>B1F8B9E6-2FD7-4D4D-7F37-D306A6ECDD7A</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="An_Fabricare" id="E8769EB7-9B88-D4A0-0528-94B4E20818D9">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>0DADF428-E20C-DC14-B30A-4E21D83B81FD</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<constraintName>Spec_Tr_An_Fabricare_ck</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="An_Fabricare &gt;=1990"/>
+</checkConstraint>
+<ownDataTypeParameters>,4,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Nr_Locuri" id="893EEC1A-C0B9-79BC-A8C6-2469AD25BB12">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>BE56AD99-4AC9-97C7-30CE-F92FCE6FA7A4</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<constraintName>Speci_Tr_Nr_Locuri_ck</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<listOfRanges>
+<rangeDef class="oracle.dbtools.crest.model.design.constraint.AVT">
+<beginValue>1</beginValue>
+<endValue>122</endValue>
+</rangeDef>
+</listOfRanges>
+</Column>
+<Column name="Stare" id="9493B541-5E09-C09C-6DB7-AD33661D72AB">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>0644E99B-A2CE-1C73-6776-FE531C2934EE</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Descriere" id="D323AFE1-96D3-FC3B-3C68-6143CCB5DA1A">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>CA98B449-2C79-27B2-29E7-0B5A94633172</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>300</dataTypeSize>
+<ownDataTypeParameters>300,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="C6E76FCC-EEEC-D283-1FEE-8ABBE1452361" name="Specificatii_Transport_PK">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>63383719-E885-C7D6-BB5A-FAB13421FB95</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9BF7BE84-55FD-5D6F-B41C-10323D181095"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1C98FCA4-97E8-625E-209B-574DF84AF36C" name="Spec_Tr_Nr_Inmatriculare_uk">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>34C831C2-1461-932F-B35F-506EAEC1D58F</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="50B187F6-A91D-86F8-A818-6020C2700CBD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F52DAADD-F17E-DE8A-4F5A-D9271EE5E88E" name="specificatii_transport_fk">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>FA3F99E8-3940-FAB5-4807-9A0F6B37AE02</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9BF7BE84-55FD-5D6F-B41C-10323D181095"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,31 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev11g class="oracle.dbtools.crest.model.design.storage.oracle.v11g.TableProxyOraclev11g" name="Transport" directorySegmentName="seg_0" id="89A0B425-2676-E4BF-2BDB-20BC3EFCAA3D">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="Tip" id="1845CE0F-B2EC-62CF-C5F2-B2C78DF89856">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Id_Transport" id="24A9BF6A-DC31-E647-EFCE-B2286B2C9035">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="Transport_PK" id="7075286D-7867-F829-314C-BA7ED79D6CCC">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev11g>

@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="3985C0DC-8FA9-527F-2B0C-7CCF1F1AB901" containerWithKeyObject="1568589F-FADC-CC88-9F60-98A0F5E0888B" localFKIndex="8BFAAB12-6289-3E51-F9C5-74706052E05F" name="bilete_cursa_fk">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>29CCDEB9-0C1D-A856-4415-E4447DC4D3DC</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<referredTableLongName>Curse</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>BEAB6A31-F3D2-B603-AE21-7B3EF606F771</referredTableID>
+<keyObject>8B287430-04C5-15E9-F671-2C224FF90AFB</keyObject>
+<referredKeyID>8B287430-04C5-15E9-F671-2C224FF90AFB</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>Id_Cursa</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

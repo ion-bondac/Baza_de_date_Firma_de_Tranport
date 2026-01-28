@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="F177DB76-A0DE-8A81-E930-78E738A09B47" mainViewID="2C22BC9C-3168-E5EE-628E-9F8AECED4C57">
+<createdBy>user</createdBy>
+<createdTime>2025-10-22 10:41:41 UTC</createdTime>
+<ownerDesignName>Tema2_bdp_Bondac_Ion</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>

@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="56AE7ACE-6A50-993D-36BB-7EE29233CA09" containerWithKeyObject="BEAB6A31-F3D2-B603-AE21-7B3EF606F771" localFKIndex="FF844FD0-1337-CF8E-BE8F-AF98967E5992" name="soferi_curse_fk">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>37B21662-3613-829B-BA2B-17A56C43B6F2</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<referredTableLongName>Soferi</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>BDA540C2-D90B-E393-22E8-2ADD9729E600</referredTableID>
+<keyObject>6E97CEE6-9312-8CA5-AE40-17AA0FA0304B</keyObject>
+<referredKeyID>6E97CEE6-9312-8CA5-AE40-17AA0FA0304B</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>Id_Sofer</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

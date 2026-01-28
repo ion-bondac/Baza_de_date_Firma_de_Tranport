@@ -1,0 +1,41 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev11g class="oracle.dbtools.crest.model.design.storage.oracle.v11g.TableProxyOraclev11g" name="Soferi" directorySegmentName="seg_0" id="BDA540C2-D90B-E393-22E8-2ADD9729E600">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="Experienta" id="3A674FE6-1B1E-7092-2648-A0D4180D2713">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Nume" id="670771C9-E5D6-0A31-F054-0E70AFF987E4">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Id_Sofer" id="67B6306B-E2B8-B245-227F-BB25DD6DAC4D">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Prenume" id="9CB4CC29-ED16-EC13-1053-637533D012F2">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="Soferi_PK" id="6E97CEE6-9312-8CA5-AE40-17AA0FA0304B">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev11g>

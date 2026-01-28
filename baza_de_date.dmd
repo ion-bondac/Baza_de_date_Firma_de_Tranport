@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="tema4" id="65A354FB-12F0-0CE8-8F2F-74974D4E3BF5" version="3.5">
+<createdBy>user</createdBy>
+<createdTime>2025-10-22 10:41:41 UTC</createdTime>
+<ownerDesignName>Tema2_bdp_Bondac_Ion</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>65A354FB-12F0-0CE8-8F2F-74974D4E3BF5</designId>
+</OSDM_Design>

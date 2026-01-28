@@ -1,0 +1,92 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="F5449931-A5CD-19D6-FDA0-595034812639" name="Locatii">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>34B88586-7939-036D-569C-E0148D693227</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Id_Locatie" id="A5A685AE-7F98-5140-4376-92CA23E9D746">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>30CE5BB2-DCE5-8A4E-22B1-5B7C66A958DE</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Oras" id="0589B15E-EF8B-6596-2B3E-AA80CA2ED7C8">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>01F999CB-EE8E-E2BB-44A3-18D24A4B71CB</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<constraintName>Locatii_Oras_ck</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="length(Oras) &gt; 0"/>
+</checkConstraint>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Descriere" id="9EE90F10-E73B-D199-E3B5-FCFD744BE481">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>80CBEB5F-8846-18EF-12D4-61FD9E162CE5</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>200</dataTypeSize>
+<ownDataTypeParameters>200,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Adresa" id="543613E0-A625-D122-8353-D32B28C5A98D">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>4D153D22-F5E1-3658-BB79-DE07F14779E0</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="D9E4D30F-FC4B-CB73-04BB-50DA9A6F929B" name="Locatii_PK">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>E8B4A954-A721-C31F-B4A0-816AA503C7D3</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A5A685AE-7F98-5140-4376-92CA23E9D746"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="051EE3C1-4BBA-C300-7383-2AF4DA0EC000" name="Locatii_locatie_uk">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>012EB83A-4AB0-E09E-1ACE-926FD003A5A1</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0589B15E-EF8B-6596-2B3E-AA80CA2ED7C8"/>
+<colUsage columnID="543613E0-A625-D122-8353-D32B28C5A98D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

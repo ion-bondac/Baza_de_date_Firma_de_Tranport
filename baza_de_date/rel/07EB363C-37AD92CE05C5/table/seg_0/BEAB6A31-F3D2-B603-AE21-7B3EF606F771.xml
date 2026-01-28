@@ -1,0 +1,181 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="BEAB6A31-F3D2-B603-AE21-7B3EF606F771" name="Curse">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>3E1D1F19-89AE-8987-F983-26ADB045D6C4</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Id_Cursa" id="5DCD3ABB-FFDF-7EA1-9F92-9E1492E7C512">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>964AECE3-6C84-6480-D359-767BA5F84F50</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Id_Transport" id="BAD22AC8-E4C1-0510-89A5-8BDD6A500DBA">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>BB259956-996A-FBCD-FB23-10CABDA9B78C</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="2E447A99-C1BA-F0E3-FF53-9250A6A572F1" referredColumn="24A9BF6A-DC31-E647-EFCE-B2286B2C9035"/>
+</associations>
+</Column>
+<Column name="Id_Sofer" id="3F894A65-E810-416E-E141-06CB849B7529">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>952D959A-EF6D-B0E8-3615-FDAE43F3B054</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="56AE7ACE-6A50-993D-36BB-7EE29233CA09" referredColumn="67B6306B-E2B8-B245-227F-BB25DD6DAC4D"/>
+</associations>
+</Column>
+<Column name="Id_Locatie_plecare" id="CD70BCA9-DF55-7834-214E-6C4DCEF64920">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>F94FFAFE-4AA7-368B-EF97-26A5CE382C15</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="C2A509F9-8C33-E94B-022B-F1698A744C27" referredColumn="A5A685AE-7F98-5140-4376-92CA23E9D746"/>
+</associations>
+</Column>
+<Column name="Id_Locatie_sosire" id="1BA25693-470C-4FEE-14DC-C74D46AE4F6F">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>0BDFEC77-F85A-FA6F-5010-6FC68F35E33A</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="C66F5AF9-C439-B8E7-1FF2-64EB43B84B35" referredColumn="A5A685AE-7F98-5140-4376-92CA23E9D746"/>
+</associations>
+</Column>
+<Column name="Durata_minute" id="A0A10962-CEDE-9779-5444-D43A8076FCBA">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>791421AE-BBB7-3D88-346B-E52C3881ECCA</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<constraintName>Curse_Durata_minute_ck</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="Durata_minute &gt; 0"/>
+</checkConstraint>
+<ownDataTypeParameters>,5,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Data_Plecare" id="F2A6696B-30CF-7B79-460B-D4BD4CAAA901">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>72319E8E-EB53-2A50-66C0-DA285B40D4E8</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="8B287430-04C5-15E9-F671-2C224FF90AFB" name="Curse_PK">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>E2315677-F855-14A2-4249-E608B38045CB</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5DCD3ABB-FFDF-7EA1-9F92-9E1492E7C512"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3A11251A-2396-F228-4FD8-074623387CFE" name="Curse_Loc_uq">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>76FC95E8-9BA9-7413-8C47-C2170927C45C</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F2A6696B-30CF-7B79-460B-D4BD4CAAA901"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="21A15865-2C6A-B880-5C01-5B54A21FEF83" name="cursa_locatie_plecare_fk">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>006BD90E-DA6D-EA85-4E63-8A9C28D3B304</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CD70BCA9-DF55-7834-214E-6C4DCEF64920"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="6ABF8ECA-4A29-0F16-A56C-E4483349CB35" name="cursa_locatie_sosire_fk">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>F07D22C5-DBB9-46F0-B2AA-CEDDF90B8C00</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1BA25693-470C-4FEE-14DC-C74D46AE4F6F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="FF844FD0-1337-CF8E-BE8F-AF98967E5992" name="soferi_curse_fk">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>37B21662-3613-829B-BA2B-17A56C43B6F2</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3F894A65-E810-416E-E141-06CB849B7529"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="481EEFC3-BB80-CD7F-47F1-9D6B03CB183B" name="transport_curse_fk">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>65A9FA6D-22BE-59D0-A14E-48EB5BFAA354</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BAD22AC8-E4C1-0510-89A5-8BDD6A500DBA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

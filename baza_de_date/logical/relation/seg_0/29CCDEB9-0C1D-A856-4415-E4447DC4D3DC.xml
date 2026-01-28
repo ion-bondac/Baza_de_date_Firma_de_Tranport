@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="bilete_cursa_fk" directorySegmentName="seg_0" id="29CCDEB9-0C1D-A856-4415-E4447DC4D3DC">
+<createdBy>user</createdBy>
+<createdTime>2025-11-09 19:36:03 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="true"/>
+</engineerTo>
+<sourcePk>E2315677-F855-14A2-4249-E608B38045CB</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>are mai multe</nameOnSource>
+<nameOnTarget>apartine unei</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>3E1D1F19-89AE-8987-F983-26ADB045D6C4</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>EC727CA3-6436-0EA0-DFE8-2C5D41AB0839</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

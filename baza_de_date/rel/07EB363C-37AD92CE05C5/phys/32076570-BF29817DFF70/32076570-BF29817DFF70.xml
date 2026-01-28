@@ -1,0 +1,6 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<StorageDesignOraclev11g class="oracle.dbtools.crest.model.design.storage.oracle.v11g.StorageDesignOraclev11g" name="Oracle Database 11g" id="825279C6-5B14-B246-C146-3F48CECCF7F1" siteID="32076570-2523-435C-2E92-BF29817DFF70" siteName="Oracle Database 11g" siteType="9">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:25:56 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+</StorageDesignOraclev11g>

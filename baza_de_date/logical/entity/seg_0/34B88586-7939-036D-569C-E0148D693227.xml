@@ -1,0 +1,105 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="34B88586-7939-036D-569C-E0148D693227" name="Locatii">
+<createdBy>user</createdBy>
+<createdTime>2025-10-26 13:31:31 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Id_Locatie" id="30CE5BB2-DCE5-8A4E-22B1-5B7C66A958DE">
+<createdBy>user</createdBy>
+<createdTime>2025-10-26 13:31:39 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Oras" id="01F999CB-EE8E-E2BB-44A3-18D24A4B71CB">
+<createdBy>user</createdBy>
+<createdTime>2025-10-26 13:31:54 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="true"/>
+</engineerTo>
+<constraintName>Locatii_Oras_ck</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="length(Oras) &gt; 0"/>
+</checkConstraint>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Descriere" id="80CBEB5F-8846-18EF-12D4-61FD9E162CE5">
+<createdBy>user</createdBy>
+<createdTime>2025-10-26 13:32:38 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>200</dataTypeSize>
+<ownDataTypeParameters>200,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Adresa" id="4D153D22-F5E1-3658-BB79-DE07F14779E0">
+<createdBy>user</createdBy>
+<createdTime>2025-10-26 13:33:01 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="E8B4A954-A721-C31F-B4A0-816AA503C7D3" name="Locatii PK">
+<createdBy>user</createdBy>
+<createdTime>2025-10-26 13:31:52 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>30CE5BB2-DCE5-8A4E-22B1-5B7C66A958DE</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="012EB83A-4AB0-E09E-1ACE-926FD003A5A1" name="Locatii_locatie_uk">
+<createdBy>user</createdBy>
+<createdTime>2025-10-26 16:05:36 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="false"/>
+</engineerTo>
+<newElementsIDs>01F999CB-EE8E-E2BB-44A3-18D24A4B71CB,4D153D22-F5E1-3658-BB79-DE07F14779E0</newElementsIDs>
+<usedAttributes>
+<attributeRef>01F999CB-EE8E-E2BB-44A3-18D24A4B71CB</attributeRef>
+<attributeRef>4D153D22-F5E1-3658-BB79-DE07F14779E0</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,54 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="89A0B425-2676-E4BF-2BDB-20BC3EFCAA3D" name="Transport">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>5312B4BB-66D1-3583-59A3-A376E6BD54E5</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Id_Transport" id="24A9BF6A-DC31-E647-EFCE-B2286B2C9035">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>5F396414-8840-1F11-4BB5-A75C2BEF3708</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Tip" id="1845CE0F-B2EC-62CF-C5F2-B2C78DF89856">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>31BB7F55-D758-6660-0D04-AFA5E84E7C22</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<constraintName>Transport_Tip_ck</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="length(Tip) &gt; 0"/>
+</checkConstraint>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="7075286D-7867-F829-314C-BA7ED79D6CCC" name="Transport_PK">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>DD386E6C-4B1E-FEAC-C071-2A322BB6AEE5</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="24A9BF6A-DC31-E647-EFCE-B2286B2C9035"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

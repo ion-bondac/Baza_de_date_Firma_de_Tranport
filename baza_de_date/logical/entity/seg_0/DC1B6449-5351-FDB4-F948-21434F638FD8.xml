@@ -1,0 +1,98 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="DC1B6449-5351-FDB4-F948-21434F638FD8" name="Soferi">
+<createdBy>user</createdBy>
+<createdTime>2025-10-26 12:14:26 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Id_Sofer" id="2490F391-E7C5-C41E-2180-FE6FAB6680A4">
+<createdBy>user</createdBy>
+<createdTime>2025-10-26 12:47:50 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Nume" id="3FDCAFB5-CE26-B46A-5100-05112EE4AFC8">
+<createdBy>user</createdBy>
+<createdTime>2025-10-26 12:48:16 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="true"/>
+</engineerTo>
+<constraintName>Soferi_Nume_ck</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="length(Nume) &gt; 0"/>
+</checkConstraint>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Prenume" id="F2B98EDC-BF5A-ED31-FF1E-BBADC8C2AA5D">
+<createdBy>user</createdBy>
+<createdTime>2025-10-26 12:48:39 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="true"/>
+</engineerTo>
+<constraintName>Soferi_Prenume_ck</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="length(Prenume) &gt; 0"/>
+</checkConstraint>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Experienta" id="FAF92A8F-693A-1F08-0516-DD242F0B1A47">
+<createdBy>user</createdBy>
+<createdTime>2025-10-26 12:49:23 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="true"/>
+</engineerTo>
+<constraintName>Soferi_Experienta_ck</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="Experienta &gt;= 0"/>
+</checkConstraint>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="EC0EB736-8C95-3236-9099-3173F2624EAD" name="Soferi PK">
+<createdBy>user</createdBy>
+<createdTime>2025-10-26 12:48:12 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>2490F391-E7C5-C41E-2180-FE6FAB6680A4</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

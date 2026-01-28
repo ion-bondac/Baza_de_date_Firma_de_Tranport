@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="bilete_clienti_fk" directorySegmentName="seg_0" id="F0AC027E-80A6-E476-13EF-C2DDB15DD8DA">
+<createdBy>user</createdBy>
+<createdTime>2025-11-09 19:31:41 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="true"/>
+</engineerTo>
+<sourcePk>81E95F10-7E74-69EE-519E-C39090463E7C</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>poate avea</nameOnSource>
+<nameOnTarget>are un</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>83AF02B8-0104-C4AA-37BE-CBF9DFEAF6E9</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>EC727CA3-6436-0EA0-DFE8-2C5D41AB0839</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

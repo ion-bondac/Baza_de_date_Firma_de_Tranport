@@ -1,0 +1,152 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="1568589F-FADC-CC88-9F60-98A0F5E0888B" name="Bilete">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>EC727CA3-6436-0EA0-DFE8-2C5D41AB0839</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Id_Bilet" id="49BEED09-AF0F-A7C2-9676-7185C579BA7B">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>E7D17136-8C3C-B454-C4E2-8E01B551A7C2</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Pret" id="3FAB04A5-2076-8763-4FFE-50361CDA97BF">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>42881B42-FC4D-1A7D-15FD-ACD535CAC576</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<constraintName>Bilete_Pret_ck</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="Pret &gt; 0"/>
+</checkConstraint>
+<ownDataTypeParameters>,4,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Loc" id="BF81CB3E-80B4-93F6-2227-BFAAF25CC1AE">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>37238964-817F-6AB2-919F-A3AD865487F0</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<constraintName>Bilete_Loc_ck</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>6</dataTypeSize>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="length(Loc) &gt; 0"/>
+</checkConstraint>
+<ownDataTypeParameters>6,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Status" id="478F5AAC-FF34-D062-21C4-7537E2B04252">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>442AD5B2-9E1C-517B-9574-CCCA546F80EE</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<constraintName>Bilete_Status_ck</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<listOfValues>
+<valueDef value="cumparat" description=""/>
+<valueDef value="rezervat" description=""/>
+</listOfValues>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Id_client" id="B35AC373-AFC9-3F0E-EA72-05182BE79A3C">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>5CC4C619-2CE0-A9ED-185E-AB06657D3E85</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="14913767-F0C5-9DC0-0BB2-EDC5E0164F35" referredColumn="D334CE65-E932-5076-5AA8-FA8CA159BE28"/>
+</associations>
+</Column>
+<Column name="Id_Cursa" id="253FD529-D0B6-042B-78EB-D3910F4C26FE">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>174E0C9E-C146-8D22-4F0B-C522F57FEE18</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="3985C0DC-8FA9-527F-2B0C-7CCF1F1AB901" referredColumn="5DCD3ABB-FFDF-7EA1-9F92-9E1492E7C512"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="13A4E4F8-3C4F-37F5-4DDF-F85A06D0BD3D" name="Bilete_PK">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>E743A681-32F0-E9F0-59A9-F5FA2A1F0AF2</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="49BEED09-AF0F-A7C2-9676-7185C579BA7B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="4275484F-02A6-15AB-7747-C8191E76FC30" name="Bilete_Loc_uq">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>5525B50F-3EBC-7A3F-0CC3-D8A6695E2D8B</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BF81CB3E-80B4-93F6-2227-BFAAF25CC1AE"/>
+<colUsage columnID="253FD529-D0B6-042B-78EB-D3910F4C26FE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="D6570336-D3EA-4999-FD03-2D4A145B15A2" name="bilete_clienti_fk">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>F0AC027E-80A6-E476-13EF-C2DDB15DD8DA</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B35AC373-AFC9-3F0E-EA72-05182BE79A3C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="8BFAAB12-6289-3E51-F9C5-74706052E05F" name="bilete_cursa_fk">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>29CCDEB9-0C1D-A856-4415-E4447DC4D3DC</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="253FD529-D0B6-042B-78EB-D3910F4C26FE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

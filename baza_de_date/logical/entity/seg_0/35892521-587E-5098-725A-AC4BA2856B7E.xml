@@ -1,0 +1,140 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="35892521-587E-5098-725A-AC4BA2856B7E" name="Specificatii_Transport">
+<createdBy>user</createdBy>
+<createdTime>2025-10-26 13:05:15 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Id_Transport" id="E03864BF-67B7-98CD-CB23-DB288505467D">
+<createdBy>user</createdBy>
+<createdTime>2025-11-09 19:27:56 UTC</createdTime>
+<generatorID>FA3F99E8-3940-FAB5-4807-9A0F6B37AE02</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="true"/>
+</engineerTo>
+<referedAttribute>5F396414-8840-1F11-4BB5-A75C2BEF3708</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Nr_Inmatriculare" id="B1F8B9E6-2FD7-4D4D-7F37-D306A6ECDD7A">
+<createdBy>user</createdBy>
+<createdTime>2025-10-26 16:03:41 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="An_Fabricare" id="0DADF428-E20C-DC14-B30A-4E21D83B81FD">
+<createdBy>user</createdBy>
+<createdTime>2025-10-26 13:07:14 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="true"/>
+</engineerTo>
+<constraintName>Spec_Tr_An_Fabricare_ck</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="An_Fabricare &gt;=1990"/>
+</checkConstraint>
+<ownDataTypeParameters>,4,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Nr_Locuri" id="BE56AD99-4AC9-97C7-30CE-F92FCE6FA7A4">
+<createdBy>user</createdBy>
+<createdTime>2025-10-26 13:07:38 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="true"/>
+</engineerTo>
+<constraintName>Speci_Tr_Nr_Locuri_ck</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
+<listOfRanges>
+<rangeDef class="oracle.dbtools.crest.model.design.constraint.AVT">
+<beginValue>1</beginValue>
+<endValue>122</endValue>
+</rangeDef>
+</listOfRanges>
+</Attribute>
+<Attribute name="Stare" id="0644E99B-A2CE-1C73-6776-FE531C2934EE">
+<createdBy>user</createdBy>
+<createdTime>2025-10-26 13:08:10 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Descriere" id="CA98B449-2C79-27B2-29E7-0B5A94633172">
+<createdBy>user</createdBy>
+<createdTime>2025-10-26 13:08:55 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>300</dataTypeSize>
+<ownDataTypeParameters>300,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="34C831C2-1461-932F-B35F-506EAEC1D58F" name="Spec_Tr_Nr_Inmatriculare_uk">
+<createdBy>user</createdBy>
+<createdTime>2025-10-26 16:04:56 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="false"/>
+</engineerTo>
+<newElementsIDs>B1F8B9E6-2FD7-4D4D-7F37-D306A6ECDD7A</newElementsIDs>
+<usedAttributes>
+<attributeRef>B1F8B9E6-2FD7-4D4D-7F37-D306A6ECDD7A</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="63383719-E885-C7D6-BB5A-FAB13421FB95" name="Specificatii_Transport PK">
+<createdBy>user</createdBy>
+<createdTime>2025-11-09 19:27:03 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>E03864BF-67B7-98CD-CB23-DB288505467D</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

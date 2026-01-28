@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="F78E8B80-1E04-62EF-59FC-F24538ADCEF8" containerWithKeyObject="6B8A3E31-7E98-0B1C-C29F-98DB6D0E28A1" localFKIndex="F52DAADD-F17E-DE8A-4F5A-D9271EE5E88E" name="specificatii_transport_fk">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>FA3F99E8-3940-FAB5-4807-9A0F6B37AE02</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<referredTableLongName>Transport</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>89A0B425-2676-E4BF-2BDB-20BC3EFCAA3D</referredTableID>
+<keyObject>7075286D-7867-F829-314C-BA7ED79D6CCC</keyObject>
+<referredKeyID>7075286D-7867-F829-314C-BA7ED79D6CCC</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>Id_Transport</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

@@ -1,0 +1,71 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev11g class="oracle.dbtools.crest.model.design.storage.oracle.v11g.TableProxyOraclev11g" name="Bilete" directorySegmentName="seg_0" id="1568589F-FADC-CC88-9F60-98A0F5E0888B">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="Id_Cursa" id="253FD529-D0B6-042B-78EB-D3910F4C26FE">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Pret" id="3FAB04A5-2076-8763-4FFE-50361CDA97BF">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Status" id="478F5AAC-FF34-D062-21C4-7537E2B04252">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Id_Bilet" id="49BEED09-AF0F-A7C2-9676-7185C579BA7B">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Id_client" id="B35AC373-AFC9-3F0E-EA72-05182BE79A3C">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Loc" id="BF81CB3E-80B4-93F6-2227-BFAAF25CC1AE">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="bilete_cursa_fk" id="8BFAAB12-6289-3E51-F9C5-74706052E05F">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="bilete_clienti_fk" id="D6570336-D3EA-4999-FD03-2D4A145B15A2">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="Bilete_PK" id="13A4E4F8-3C4F-37F5-4DDF-F85A06D0BD3D">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+<uniqueKeys>
+<UniqueKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UniqueOraclev10g" name="Bilete_Loc_uq" id="4275484F-02A6-15AB-7747-C8191E76FC30">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 18:58:21 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</UniqueKey>
+</uniqueKeys>
+</TableProxyOraclev11g>

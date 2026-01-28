@@ -1,0 +1,128 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="E0267E9E-7607-49B6-0DAB-DFD829548F81" name="Clienti">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>83AF02B8-0104-C4AA-37BE-CBF9DFEAF6E9</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Id_client" id="D334CE65-E932-5076-5AA8-FA8CA159BE28">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>D7835D1D-1452-2CF1-1FBC-0F2013FBADE8</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Nume_Client" id="F0A0F003-2182-E149-B292-15906B0DE5DD">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>999BE880-F7BF-AFFB-AF82-B1BB286E60D7</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<constraintName>Clienti_Nume_Client_ck</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="length(Nume_Client) &gt; 0"/>
+</checkConstraint>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Prenume_Client" id="53AB1236-EB55-EE77-689D-82794F81CFAE">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>E77D1FC3-22EA-E89C-95D3-1D16313F663D</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<constraintName>Clienti_Prenume_Client_ck</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="length(Prenume_Client) &gt; 0 "/>
+</checkConstraint>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Adresa_Electronica" id="D5A19766-871C-5CE5-9C2B-9F95DD3243C0">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>0767A693-45C0-6397-27B5-8A532185012E</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<constraintName>Clienti_Adresa_Electronica_ck</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>110</dataTypeSize>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="regexp_like(Adresa_Electronica, &apos;[a-z0-9._%-]+@[a-z0-9._%-]+\.[a-z]{2,4}&apos;)"/>
+</checkConstraint>
+<ownDataTypeParameters>110,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Categorie" id="5AF719BF-4954-2976-5EA8-CC2543FC5121">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>0D9E60D2-0AFA-ED37-F5C4-4CD0788D2075</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<constraintName>Clienti_Categorie_ck</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<listOfValues>
+<valueDef value="normal" description=""/>
+<valueDef value="pensionar" description=""/>
+<valueDef value="student" description=""/>
+</listOfValues>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Data_inregistrarii" id="426681C6-01BA-7A40-6DB8-50249DA548FF">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>50D1204A-4C0A-F586-6B6B-2C3889DA322F</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<defaultValue>SYSDATE</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="0F916CCE-62B9-6987-D25D-155649067DDA" name="Clienti_PK">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>81E95F10-7E74-69EE-519E-C39090463E7C</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D334CE65-E932-5076-5AA8-FA8CA159BE28"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="8C102952-5E28-0841-153E-D1D3EE37C731" name="Clienti_Adresa_Electronica_uk">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>A1D3C5CA-76F7-90DA-7D8A-59DC0F2A53B4</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D5A19766-871C-5CE5-9C2B-9F95DD3243C0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

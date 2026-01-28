@@ -1,0 +1,94 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="7E7784DE-47C0-C7AA-F2D1-36BABC7330D6" name="Plati">
+<createdBy>user</createdBy>
+<createdTime>2025-10-26 13:42:55 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Id_Bilet" id="018C0486-8A55-1E37-88DC-F2ADB0D43CB9">
+<createdBy>user</createdBy>
+<createdTime>2025-11-09 19:38:15 UTC</createdTime>
+<generatorID>0DA4570C-5E27-A44E-2191-A4C2F159FD3B</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="true"/>
+</engineerTo>
+<referedAttribute>E7D17136-8C3C-B454-C4E2-8E01B551A7C2</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Tip_Plata" id="E5780A04-A788-8AEA-2D4C-E48E006D1A24">
+<createdBy>user</createdBy>
+<createdTime>2025-10-26 13:45:37 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="true"/>
+</engineerTo>
+<constraintName>Plati_Tip_Plata_ck</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<listOfValues>
+<valueDef value="card" description=""/>
+<valueDef value="cash" description=""/>
+<valueDef value="transfer" description=""/>
+</listOfValues>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Data_Plata" id="56D9AF68-1F1C-BCD8-BE2F-46A1767FA0A2">
+<createdBy>user</createdBy>
+<createdTime>2025-10-26 13:46:19 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="F806323A-4608-FB79-4729-8722C3277A71" name="Plati_Plati_uq">
+<createdBy>user</createdBy>
+<createdTime>2025-10-26 15:59:30 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="false"/>
+</engineerTo>
+<newElementsIDs>E5780A04-A788-8AEA-2D4C-E48E006D1A24</newElementsIDs>
+<usedAttributes>
+<attributeRef>E5780A04-A788-8AEA-2D4C-E48E006D1A24</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="510D0E56-7E4A-904A-3699-EB5D7CECF626" name="Plati PK">
+<createdBy>user</createdBy>
+<createdTime>2025-11-09 19:38:52 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<newElementsIDs>018C0486-8A55-1E37-88DC-F2ADB0D43CB9</newElementsIDs>
+<usedAttributes>
+<attributeRef>018C0486-8A55-1E37-88DC-F2ADB0D43CB9</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="28DA9A52-E0B7-FC95-A1AB-5915BAB2C1CA" containerWithKeyObject="77BF798C-A761-70EE-C33E-A31F68036CB2" localFKIndex="8F610A79-719F-5AC2-E5FC-B909E1F1F458" name="bilet_plata_fk">
+<createdBy>user</createdBy>
+<createdTime>2025-11-22 17:46:39 UTC</createdTime>
+<generatorID>0DA4570C-5E27-A44E-2191-A4C2F159FD3B</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<referredTableLongName>Bilete</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>1568589F-FADC-CC88-9F60-98A0F5E0888B</referredTableID>
+<keyObject>13A4E4F8-3C4F-37F5-4DDF-F85A06D0BD3D</keyObject>
+<referredKeyID>13A4E4F8-3C4F-37F5-4DDF-F85A06D0BD3D</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>Id_Bilet</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

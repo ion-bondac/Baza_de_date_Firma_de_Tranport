@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="specificatii_transport_fk" directorySegmentName="seg_0" id="FA3F99E8-3940-FAB5-4807-9A0F6B37AE02">
+<createdBy>user</createdBy>
+<createdTime>2025-11-09 19:27:56 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="true"/>
+</engineerTo>
+<sourcePk>DD386E6C-4B1E-FEAC-C071-2A322BB6AEE5</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>are o</nameOnSource>
+<nameOnTarget>apartine unui</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>5312B4BB-66D1-3583-59A3-A376E6BD54E5</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>35892521-587E-5098-725A-AC4BA2856B7E</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

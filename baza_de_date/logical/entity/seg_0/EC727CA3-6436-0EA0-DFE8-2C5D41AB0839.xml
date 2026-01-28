@@ -1,0 +1,140 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="EC727CA3-6436-0EA0-DFE8-2C5D41AB0839" name="Bilete">
+<createdBy>user</createdBy>
+<createdTime>2025-10-26 13:38:52 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Id_Bilet" id="E7D17136-8C3C-B454-C4E2-8E01B551A7C2">
+<createdBy>user</createdBy>
+<createdTime>2025-10-26 13:39:02 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Pret" id="42881B42-FC4D-1A7D-15FD-ACD535CAC576">
+<createdBy>user</createdBy>
+<createdTime>2025-10-26 13:39:53 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="true"/>
+</engineerTo>
+<constraintName>Bilete_Pret_ck</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="Pret &gt; 0"/>
+</checkConstraint>
+<ownDataTypeParameters>,4,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Loc" id="37238964-817F-6AB2-919F-A3AD865487F0">
+<createdBy>user</createdBy>
+<createdTime>2025-10-26 13:41:17 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="true"/>
+</engineerTo>
+<constraintName>Bilete_Loc_ck</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>6</dataTypeSize>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="length(Loc) &gt; 0"/>
+</checkConstraint>
+<ownDataTypeParameters>6,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Status" id="442AD5B2-9E1C-517B-9574-CCCA546F80EE">
+<createdBy>user</createdBy>
+<createdTime>2025-10-26 13:42:04 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="true"/>
+</engineerTo>
+<constraintName>Bilete_Status_ck</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<listOfValues>
+<valueDef value="cumparat" description=""/>
+<valueDef value="rezervat" description=""/>
+</listOfValues>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Id_client" id="5CC4C619-2CE0-A9ED-185E-AB06657D3E85">
+<createdBy>user</createdBy>
+<createdTime>2025-11-09 19:31:41 UTC</createdTime>
+<generatorID>F0AC027E-80A6-E476-13EF-C2DDB15DD8DA</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="true"/>
+</engineerTo>
+<referedAttribute>D7835D1D-1452-2CF1-1FBC-0F2013FBADE8</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Id_Cursa" id="174E0C9E-C146-8D22-4F0B-C522F57FEE18">
+<createdBy>user</createdBy>
+<createdTime>2025-11-09 19:36:03 UTC</createdTime>
+<generatorID>29CCDEB9-0C1D-A856-4415-E4447DC4D3DC</generatorID>
+<ownerDesignName>tema4</ownerDesignName>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="true"/>
+</engineerTo>
+<referedAttribute>964AECE3-6C84-6480-D359-767BA5F84F50</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="E743A681-32F0-E9F0-59A9-F5FA2A1F0AF2" name="Bilete PK">
+<createdBy>user</createdBy>
+<createdTime>2025-10-26 13:39:17 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>E7D17136-8C3C-B454-C4E2-8E01B551A7C2</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="5525B50F-3EBC-7A3F-0CC3-D8A6695E2D8B" name="Bilete_Loc_uq">
+<createdBy>user</createdBy>
+<createdTime>2025-10-26 15:54:35 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="false"/>
+</engineerTo>
+<newElementsIDs>37238964-817F-6AB2-919F-A3AD865487F0</newElementsIDs>
+<usedAttributes>
+<attributeRef>37238964-817F-6AB2-919F-A3AD865487F0</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

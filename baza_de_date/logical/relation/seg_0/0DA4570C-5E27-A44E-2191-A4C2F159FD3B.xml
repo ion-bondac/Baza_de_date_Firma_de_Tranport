@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="bilet_plata_fk" directorySegmentName="seg_0" id="0DA4570C-5E27-A44E-2191-A4C2F159FD3B">
+<createdBy>user</createdBy>
+<createdTime>2025-11-09 19:38:15 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="true"/>
+</engineerTo>
+<sourcePk>E743A681-32F0-E9F0-59A9-F5FA2A1F0AF2</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>are o</nameOnSource>
+<nameOnTarget>achita un</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>EC727CA3-6436-0EA0-DFE8-2C5D41AB0839</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>7E7784DE-47C0-C7AA-F2D1-36BABC7330D6</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

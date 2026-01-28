@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="cursa_locatie_plecare_fk" directorySegmentName="seg_0" id="006BD90E-DA6D-EA85-4E63-8A9C28D3B304">
+<createdBy>user</createdBy>
+<createdTime>2025-11-09 19:32:51 UTC</createdTime>
+<ownerDesignName>tema4</ownerDesignName>
+<engineerTo>
+<item key="07EB363C-C47B-294F-391A-37AD92CE05C5" value="true"/>
+</engineerTo>
+<sourcePk>E8B4A954-A721-C31F-B4A0-816AA503C7D3</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>are </nameOnSource>
+<nameOnTarget>pleaca din o</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>34B88586-7939-036D-569C-E0148D693227</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>3E1D1F19-89AE-8987-F983-26ADB045D6C4</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
